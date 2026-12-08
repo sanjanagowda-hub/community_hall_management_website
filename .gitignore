@@ -1,0 +1,6 @@
+# The live database holds real people's data: never commit it.
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
