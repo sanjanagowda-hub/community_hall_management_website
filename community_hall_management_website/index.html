@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Hall | Booking System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav container">
+    <a class="brand" href="#home"><span class="brand-icon">⌂</span><span>Community<span class="brand-light">Hall</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#halls">Halls</a><a href="#availability">Availability</a>
+      <a href="#booking">Book a Hall</a><a href="#admin">Admin</a>
+    </div>
+    <a class="nav-cta" href="#booking">Book now <span>↗</span></a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> SIMPLE • ORGANIZED • CONVENIENT</div>
+      <h1>Make room for<br><em>great moments.</em></h1>
+      <p class="hero-lead">Find the right community hall for your wedding, meeting, birthday party or special event. Check dates and send a booking request in minutes.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#halls">Explore halls <span>→</span></a><a class="text-link" href="#availability">Check availability <span>↗</span></a></div>
+      <div class="hero-proof"><div class="avatar-stack"><span>✦</span><span>⌂</span><span>♡</span></div><span>One simple place to manage every event</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="art-card art-main">
+        <div class="art-top"><span>YOUR EVENT, YOUR SPACE</span><span class="art-star">✳</span></div>
+        <div class="hall-illustration"><div class="sun"></div><div class="roof"></div><div class="building"><div class="door"></div><div class="window"></div><div class="window"></div></div><div class="plant p1">♧</div><div class="plant p2">♧</div></div>
+        <div class="art-caption"><div><strong>Find your gathering place</strong><small>Spaces for every occasion</small></div><span class="round-arrow">↗</span></div>
+      </div>
+      <div class="floating-note"><span class="note-icon">✓</span><div><strong>Easy booking</strong><small>Request in a few steps</small></div></div>
+      <div class="floating-date"><small>NEXT STEP</small><strong>Choose a date</strong><span>Check the calendar below ↘</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="stats-strip"><div class="container stats"><div><strong>01</strong><span>Browse hall details</span></div><div><strong>02</strong><span>Check available dates</span></div><div><strong>03</strong><span>Send your request</span></div><div><strong>04</strong><span>Wait for confirmation</span></div></div></section>
+
+<section class="section" id="halls">
+  <div class="container">
+    <div class="section-heading"><div><div class="eyebrow">FIND YOUR SPACE</div><h2>A hall for every <em>occasion.</em></h2></div><p>Explore the sample hall listing below. Hall capacity, facilities and location can be updated by the administrator.</p></div>
+    <div class="hall-grid" id="hallGrid">
+      <article class="hall-card">
+        <div class="hall-image image-one"><span class="image-tag">POPULAR CHOICE</span><div class="image-building">⌂</div></div>
+        <div class="hall-info"><div class="hall-title"><h3>Community Grand Hall</h3><span class="capacity">♙ 300 guests</span></div><p>Spacious hall for weddings, receptions and large community gatherings.</p><div class="amenities"><span>✦ Stage</span><span>❄ Air conditioning</span><span>♧ Parking</span></div><div class="hall-bottom"><span class="location">⌖ Main community area</span><button class="small-button book-hall" data-hall="Community Grand Hall">Book this hall ↗</button></div></div>
+      </article>
+      <article class="hall-card">
+        <div class="hall-image image-two"><span class="image-tag">MEETINGS & EVENTS</span><div class="image-building">⌂</div></div>
+        <div class="hall-info"><div class="hall-title"><h3>Harmony Function Hall</h3><span class="capacity">♙ 150 guests</span></div><p>A welcoming space for birthday parties, workshops and family functions.</p><div class="amenities"><span>✦ Stage</span><span>▤ Seating</span><span>♧ Parking</span></div><div class="hall-bottom"><span class="location">⌖ Community centre</span><button class="small-button book-hall" data-hall="Harmony Function Hall">Book this hall ↗</button></div></div>
+      </article>
+      <article class="hall-card">
+        <div class="hall-image image-three"><span class="image-tag">SMALL GATHERINGS</span><div class="image-building">⌂</div></div>
+        <div class="hall-info"><div class="hall-title"><h3>Unity Meeting Space</h3><span class="capacity">♙ 60 guests</span></div><p>A comfortable option for meetings, classes and smaller celebrations.</p><div class="amenities"><span>▤ Seating</span><span>▣ Projector</span><span>⌁ Wi-Fi</span></div><div class="hall-bottom"><span class="location">⌖ Local community block</span><button class="small-button book-hall" data-hall="Unity Meeting Space">Book this hall ↗</button></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section calendar-section" id="availability">
+  <div class="container calendar-layout">
+    <div class="calendar-intro"><div class="eyebrow">PLAN WITH CONFIDENCE</div><h2>Check the date.<br><em>Make it yours.</em></h2><p>Choose a hall and browse the calendar. Dates with existing requests are marked as pending or confirmed in this demo.</p>
+      <div class="legend"><span><i class="available-dot"></i> Available</span><span><i class="pending-dot"></i> Pending</span><span><i class="booked-dot"></i> Confirmed / booked</span></div>
+      <a href="#booking" class="button button-primary">Request a booking →</a>
+    </div>
+    <div class="calendar-card">
+      <div class="calendar-toolbar"><button id="prevMonth" aria-label="Previous month">‹</button><div><strong id="monthLabel">Month Year</strong><small>Select a date</small></div><button id="nextMonth" aria-label="Next month">›</button></div>
+      <div class="calendar-grid calendar-weekdays"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+      <div class="calendar-grid" id="calendarDays"></div>
+      <div class="selected-date" id="selectedDate">Select an available date to begin.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section booking-section" id="booking">
+  <div class="container booking-layout">
+    <div class="booking-copy"><div class="eyebrow">START YOUR BOOKING</div><h2>Tell us about<br><em>your event.</em></h2><p>Fill in the details below. Your request will be saved as pending until the manager reviews and confirms it.</p>
+      <div class="booking-steps"><div><b>1</b><span><strong>Choose a hall and date</strong><small>Check availability first.</small></span></div><div><b>2</b><span><strong>Share your event details</strong><small>Provide a contact number.</small></span></div><div><b>3</b><span><strong>Wait for manager review</strong><small>Track the request in the dashboard.</small></span></div></div>
+    </div>
+    <form class="booking-form" id="bookingForm">
+      <div class="form-heading"><div><span class="form-kicker">BOOKING REQUEST</span><h3>Booking details</h3></div><span class="form-number">01 / 03</span></div>
+      <div class="form-row"><label>Full name<input name="name" required placeholder="Enter your name"></label><label>Phone number<input name="phone" type="tel" required pattern="[0-9+() -]{7,}" placeholder="Enter contact number"></label></div>
+      <label>Email address <span class="optional">(optional)</span><input name="email" type="email" placeholder="you@example.com"></label>
+      <div class="form-row"><label>Select hall<select name="hall" id="hallSelect" required><option value="">Choose a hall</option><option>Community Grand Hall</option><option>Harmony Function Hall</option><option>Unity Meeting Space</option></select></label><label>Event date<input name="date" id="bookingDate" type="date" required></label></div>
+      <div class="form-row"><label>Event type<select name="event" required><option value="">Choose event type</option><option>Wedding</option><option>Birthday party</option><option>Meeting</option><option>Family function</option><option>Workshop</option><option>Other</option></select></label><label>Expected guests<input name="guests" type="number" min="1" max="1000" required placeholder="e.g. 100"></label></div>
+      <label>Additional message <span class="optional">(optional)</span><textarea name="message" rows="3" placeholder="Tell us anything else the manager should know..."></textarea></label>
+      <button class="button button-primary submit-button" type="submit">Send booking request <span>→</span></button>
+      <p class="form-note">This demo stores requests in this browser only. No payment is collected.</p>
+      <div class="form-feedback" id="formFeedback" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<section class="section admin-section" id="admin">
+  <div class="container">
+    <div class="section-heading"><div><div class="eyebrow">MANAGER WORKSPACE</div><h2>Booking <em>dashboard.</em></h2></div><p>Review incoming requests and update their status. Demo data is saved in your browser using local storage.</p></div>
+    <div class="dashboard">
+      <div class="dashboard-top"><div><strong>Booking records</strong><small id="bookingCount">0 requests</small></div><button class="small-button clear-button" id="clearBookings">Clear demo records</button></div>
+      <div class="table-wrap"><table><thead><tr><th>Customer</th><th>Hall & event</th><th>Date</th><th>Guests</th><th>Status</th><th>Update</th></tr></thead><tbody id="bookingRows"><tr><td colspan="6" class="empty-row">No booking requests yet. Submit the form above to see one here.</td></tr></tbody></table></div>
+    </div>
+    <p class="admin-note">Project demo note: this is a front-end prototype. A real deployment needs a backend, database, authentication and server-side booking validation.</p>
+  </div>
+</section>
+
+<section class="closing"><div class="container closing-inner"><div><div class="eyebrow">COMMUNITY HALL MANAGEMENT & BOOKING SYSTEM</div><h2>A simpler way to manage<br><em>every event.</em></h2></div><a class="button button-light" href="#booking">Plan your event ↗</a></div></section>
+</main>
+<footer><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-icon">⌂</span><span>Community<span class="brand-light">Hall</span></span></a><span>Community Hall Management and Booking System</span><span>College project demo</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
